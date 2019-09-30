@@ -2,7 +2,7 @@
 
 
 # Meeting 9/30/19
-* Learning Objectives:
+Learning Objectives:
 - Understand the value of good data and project management is important
 - Learn the basic principles of data management
 - Improve file management
