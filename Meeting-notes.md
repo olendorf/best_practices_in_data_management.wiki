@@ -52,11 +52,11 @@ Worksheets:
 Topics to Include:
 * Introduction - helping yourself and future researchers
 * What is Data?
-** Research Products?
-** Public mandates
+  * Research Products?
+  * Public mandates
 * Data Sharing Video - SNAFU in 3 Acts
-** Video Discussion
+  * Video Discussion
 * Why manage data?
 * Concepts from DM as digital preservation
 * Starting a Research Project
-** Worksheet 1
+  * Worksheet 1
