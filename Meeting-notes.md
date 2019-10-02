@@ -44,10 +44,9 @@ Learning Outcomes:
 
 Worksheets:
 * Worksheet 1: who owns the data, who is on the project, data manager, role allocation, etc.
-* Worksheet: how communicating
-* Worksheet: style guide & naming conventions
-* worksheet: filing naming and organization
-* Worksheet: Metadata and documentation standards
+* Worksheet 2: how communicating
+* Worksheet 3: style guide & naming conventions, filing naming and organization
+* Worksheet 4: Metadata and documentation standards
 
 Topics to Include:
 * Introduction - helping yourself and future researchers
@@ -59,4 +58,9 @@ Topics to Include:
 * Why manage data?
 * Concepts from DM as digital preservation
 * Starting a Research Project
+  * Discuss ownership & roles
   * Worksheet 1
+  * If no data - investigate NCSU policies
+* Style Guide & Naming Conventions
+* File Management
+  * Worksheet 2
