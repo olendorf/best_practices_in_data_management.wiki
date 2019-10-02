@@ -9,6 +9,9 @@ Learning Objectives:
 - Improve collaborative skills in research projects
 - Understand how data and project management and reproducibility and open research are related
 
+Learning Outcomes:
+- Attendees will leave with an initial file management plan
+
 
 # Meeting 10/02/2019
 
