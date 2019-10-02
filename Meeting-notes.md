@@ -1,4 +1,17 @@
 # Initial Planning Meeting
+Changes:
+* Incorporate more hands on activities
+* Include more collaborative tools and practices
+* Use Apprentice 
+
+Logistics:
+* Hold workshop November 8th from 10AM - 12PM
+* Use a google form during registration to ask students questions regarding their current data practices, data types, lab practices, and build in a few pre-assessment questions
+* Use a google form at the end of the workshop to gauge impact
+* Formalize learning objectives and outcomes by early October
+
+Future goals:
+* Expand to offer sessions to specific labs (more customized)
 
 
 # Meeting 9/30/2019
