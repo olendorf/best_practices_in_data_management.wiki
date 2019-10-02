@@ -24,6 +24,7 @@ Learning Objectives:
 
 Learning Outcomes:
 - Attendees will leave with an initial file management plan
+- Ability to understand basic data practices for their data
 
 
 # Meeting 10/02/2019
@@ -42,8 +43,20 @@ Learning Outcomes:
   - Outreach/Commucation
 
 Worksheets:
-* Worksheet: who owns the data, who is on the project, data manager, role allocation, etc.
+* Worksheet 1: who owns the data, who is on the project, data manager, role allocation, etc.
 * Worksheet: how communicating
 * Worksheet: style guide & naming conventions
 * worksheet: filing naming and organization
 * Worksheet: Metadata and documentation standards
+
+Topics to Include:
+* Introduction - helping yourself and future researchers
+* What is Data?
+** Research Products?
+** Public mandates
+* Data Sharing Video - SNAFU in 3 Acts
+** Video Discussion
+* Why manage data?
+* Concepts from DM as digital preservation
+* Starting a Research Project
+** Worksheet 1
