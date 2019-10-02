@@ -61,6 +61,8 @@ Topics to Include:
   * Discuss ownership & roles
   * Worksheet 1
   * If no data - investigate NCSU policies
+* Project Communication
+  * Worksheet 2
 * Style Guide & Naming Conventions
 * File Management
-  * Worksheet 2
+  * Worksheet 3
