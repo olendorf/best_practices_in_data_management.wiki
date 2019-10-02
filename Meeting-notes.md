@@ -37,11 +37,13 @@ Learning Outcomes:
 - Changes we want to make
 - Content
 - Hands on components
-* * Worksheet: who owns the data, who is on the project, data manager, role allocation, etc.
-* * Worksheet: how communicating
-* * Worksheet: style guide & naming conventions
-* * worksheet: filing naming and organization
-* * Worksheet: Metadata and documentation standards
 - Logistic
   - Reporter
   - Outreach/Commucation
+
+Worksheets:
+* Worksheet: who owns the data, who is on the project, data manager, role allocation, etc.
+* Worksheet: how communicating
+* Worksheet: style guide & naming conventions
+* worksheet: filing naming and organization
+* Worksheet: Metadata and documentation standards
