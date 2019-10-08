@@ -42,6 +42,16 @@ Learning Outcomes:
   - Reporter
   - Outreach/Commucation
 
+
+# Meeting 10/08/2019
+
+## Agenda
+- Go through current state
+- List what needs to be done
+- Work on workshop parts
+
+---
+
 Worksheets:
 * Worksheet 1: who owns the data, who is on the project, data manager, role allocation, etc.
 * Worksheet 2: how communicating
@@ -67,10 +77,3 @@ Topics to Include:
 * File Management
   * Worksheet 3
 
-
-# Meeting 10/08/2019
-
-## Agenda
-- Go through current state
-- List what needs to be done
-- Work on workshop parts
