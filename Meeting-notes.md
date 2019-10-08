@@ -66,3 +66,11 @@ Topics to Include:
 * Style Guide & Naming Conventions
 * File Management
   * Worksheet 3
+
+
+# Meeting 10/08/2019
+
+## Agenda
+- Go through current state
+- List what needs to be done
+- Work on workshop parts
