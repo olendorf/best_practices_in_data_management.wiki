@@ -48,14 +48,15 @@ Learning Outcomes:
 ## Agenda
 - Go through current state
 - List what needs to be done
+  - Create instance in REPORTER
 - Work on workshop parts
 
 ---
 
 Worksheets:
-* Worksheet 1: who owns the data, who is on the project, data manager, role allocation, etc.
-* Worksheet 2: how communicating
-* Worksheet 3: style guide & naming conventions, filing naming and organization
+* Worksheet 1: Initial Questions: who owns the data, who is on the project, data manager, role allocation, etc.
+* Worksheet 2: Communication Strategy
+* Worksheet 3: Style guide & naming conventions, filing naming and organization
 * Worksheet 4: Metadata and documentation standards
 
 Topics to Include:
