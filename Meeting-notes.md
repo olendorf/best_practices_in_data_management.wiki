@@ -77,4 +77,8 @@ Topics to Include:
 * Style Guide & Naming Conventions
 * File Management
   * Worksheet 3
+* Metadata and Documentation
+  * Worksheet 4
+* File Storage & Access
+* Sharing Data
 
