@@ -49,6 +49,8 @@ Learning Outcomes:
 - Go through current state
 - List what needs to be done
   - Create instance in REPORTER
+  - Create description
+  - outreach
 - Work on workshop parts
 
 ---
