@@ -50,7 +50,9 @@ Learning Outcomes:
 - List what needs to be done
   - Create instance in REPORTER
   - Create description
-  - outreach
+  - outreach strategy
+  - create google form - talk with Meredith re: how to integrate with REPORTER
+  - create worksheets
 - Work on workshop parts
 
 ---
